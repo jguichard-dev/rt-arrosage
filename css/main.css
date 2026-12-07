@@ -371,7 +371,7 @@ a.close-menu-mobile:hover {
 }
 
 .splide__pagination__page.is-active {
-    background: #f90!important;
+    background: #5b9357!important;
 }
 
 footer {
@@ -427,9 +427,9 @@ footer a {
     border-radius:5px;
     text-decoration:none;
     color:#fff;
-    background-color:#f90;
+    background-color:#5b9357;
     padding:5px 10px;
 }
 .section-btn:hover {
-    background-color:#b90;
+    background-color:#74c56e;
 }
