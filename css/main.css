@@ -404,6 +404,26 @@ footer a {
     width: calc(33% - 16px);
 }
 
+#footer-menu {
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+}
+
+#footer-menu a {
+    text-decoration:none;
+    color:#fff;
+    padding:3px 6px;
+    display: block;
+    border-radius: 3px;
+    width: fit-content;
+}
+#footer-menu a:hover {
+    text-decoration:none;
+    background-color:#fff;
+    color:#444;
+}
+
 @media (max-width: 580px) {
     .cols {
         flex-direction:column;
